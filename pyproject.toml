@@ -35,6 +35,6 @@ service = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Dach-Coin/rlm-tools-bsl"
-Repository = "https://github.com/Dach-Coin/rlm-tools-bsl"
-Issues = "https://github.com/Dach-Coin/rlm-tools-bsl/issues"
+Homepage = "https://github.com/AlexIskrapro/rlm-tools-bsl-xml-nev"
+Repository = "https://github.com/AlexIskrapro/rlm-tools-bsl-xml-nev"
+Issues = "https://github.com/AlexIskrapro/rlm-tools-bsl-xml-nev/issues"
