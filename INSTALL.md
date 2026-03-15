@@ -50,7 +50,7 @@ uv --version
 ## 1. Клонировать репозиторий
 
 ```bash
-git clone https://github.com/Dach-Coin/rlm-tools-bsl.git
+git clone https://github.com/Dach-Coin/rlm-tools-bsl](https://github.com/AlexIskrapro/rlm-tools-bsl-xml-nev.git
 cd rlm-tools-bsl
 ```
 
